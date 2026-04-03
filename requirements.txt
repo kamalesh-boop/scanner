@@ -1,0 +1,7 @@
+flask
+requests
+opencv-python-headless
+numpy
+Pillow
+img2pdf
+gunicorn
